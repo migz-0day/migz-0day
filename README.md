@@ -22,6 +22,7 @@ Here are some ideas to get you started:
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -40,9 +41,9 @@ Here are some ideas to get you started:
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Apache Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)-->
 ## Exploring
-![SpiderFoot](https://img.shields.io/badge/SpiderFoot-1E1E1E?style=flat-square&logo=python&logoColor=white)
 ![Medusa](https://img.shields.io/badge/Medusa-000000?style=flat-square&logo=gnu-bash&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ## 🧰 Tools
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
@@ -53,8 +54,8 @@ Here are some ideas to get you started:
 ![YARA](https://img.shields.io/badge/YARA-FF2A2A?style=flat-square&logo=virustotal&logoColor=white)
 
 <!--
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-04202C?style=flat-square&logo=nmap&logoColor=white)
+![SpiderFoot](https://img.shields.io/badge/SpiderFoot-1E1E1E?style=flat-square&logo=python&logoColor=white)
 ![cURL](https://img.shields.io/badge/cURL-07354A?style=flat-square&logo=curl&logoColor=white)
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
@@ -79,6 +80,7 @@ Here are some ideas to get you started:
 |:---|:---|
 |[srypto](https://srypto-tau.vercel.app/)|A crypto tracking site utilizing CoinGecko API (with a 60-second delay).
 |[Barze](https://barze.vercel.app/)|A site that you can search a song or an artist .The site uses Genius API.(still in development)|  
+| [pulse](https://github.com/migz-0day/pulse)| |
 ## collaborate  
 you can contribute to [script_vault](https://github.com/migz-0day/script_vault) -it's a collection of automation scripts.You can contribute by adding a new automation script,fixing a bug,improving readability and performance,suggesting new features or scripts.
 
