@@ -80,7 +80,8 @@ Here are some ideas to get you started:
 |:---|:---|
 |[srypto](https://srypto-tau.vercel.app/)|A crypto tracking site utilizing CoinGecko API (with a 60-second delay).
 |[Barze](https://barze.vercel.app/)|A site that you can search a song or an artist .The site uses Genius API.(still in development)|  
-| [pulse](https://github.com/migz-0day/pulse)| |
+| [pulse](https://github.com/migz-0day/pulse)|A website uptime monitoring site |
+|[tasktrail](https://github.com/migz-0day/tasktrail)||
 ## collaborate  
 you can contribute to [script_vault](https://github.com/migz-0day/script_vault) -it's a collection of automation scripts.You can contribute by adding a new automation script,fixing a bug,improving readability and performance,suggesting new features or scripts.
 
@@ -96,7 +97,7 @@ you can contribute to [script_vault](https://github.com/migz-0day/script_vault) 
 <p>
 <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=migz-0day&theme=dark&border_radius=4.3" alt="GitHub Streak" /></a>
 
-[![top Langs](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=migz-0day&include=typescript&layout=compact&theme=dark)](https://github.com/stats-organisation/github-stats-extended)
+[![top Langs](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=migz-0day&layout=compact&theme=dark)](https://github.com/stats-organisation/github-stats-extended)
 </p>
 
 
