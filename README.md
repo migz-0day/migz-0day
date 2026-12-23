@@ -34,7 +34,6 @@ Here are some ideas to get you started:
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
@@ -44,6 +43,7 @@ Here are some ideas to get you started:
 ![Medusa](https://img.shields.io/badge/Medusa-000000?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 
 ## 🧰 Tools
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
@@ -79,7 +79,7 @@ Here are some ideas to get you started:
 |||
 |:---|:---|
 |[srypto](https://srypto-tau.vercel.app/)|A crypto tracking site utilizing CoinGecko API (with a 60-second delay).
-|[Barze](https://barze.vercel.app/)|A site that you can search a song or an artist .The site uses Genius API.(still in development)|  
+|[Barze](https://barze.vercel.app/)|A site that you can search a song or an artist .The site uses Genius API.(still in development) new update coming soon|  
 | [pulse](https://github.com/migz-0day/pulse)|A website uptime monitoring site |
 |[tasktrail](https://github.com/migz-0day/tasktrail)||
 ## collaborate  
