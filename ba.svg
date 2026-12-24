@@ -1,0 +1,108 @@
+<svg width="100%" height="10%" viewBox="0 0 1200 675" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bulbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="redOrnament" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="55%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </radialGradient>
+    <radialGradient id="goldOrnament" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </radialGradient>
+
+    <g id="pineSprig">
+      <path d="M0,0 Q30,-8 70,5" stroke="#14532d" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M10,-1 L4,-16 M18,-2 L14,-18 M28,-2 L26,-19 M38,-1 L38,-18 M48,1 L50,-16 M58,3 L62,-13" stroke="#166534" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M12,1 L6,15 M22,1 L18,17 M32,1 L30,18 M42,2 L42,18 M52,3 L54,17 M60,4 L64,15" stroke="#15803d" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <style>
+    .twinkle-a { animation: pulseLight 2.4s ease-in-out infinite; }
+    .twinkle-b { animation: pulseLight 2.4s ease-in-out 1.2s infinite; }
+    @keyframes pulseLight {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .snow-slow { animation: fall 11s linear infinite; }
+    .snow-fast { animation: fall 7.5s linear infinite; }
+    @keyframes fall {
+      0% { transform: translateY(-40px); opacity: 0; }
+      15% { opacity: 0.85; }
+      85% { opacity: 0.85; }
+      100% { transform: translateY(700px); opacity: 0; }
+    }
+     .btext {
+      font: 600 22px 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      fill: #ffffff;
+    }
+  </style>
+
+  <g class="snow-slow" fill="#e2e8f0">
+    <circle cx="110" cy="20" r="2.5"/><circle cx="290" cy="85" r="2"/>
+    <circle cx="460" cy="15" r="3"/><circle cx="680" cy="60" r="2.2"/>
+    <circle cx="890" cy="30" r="2.8"/><circle cx="1070" cy="95" r="2"/>
+    <circle cx="195" cy="190" r="2"/><circle cx="530" cy="160" r="2.5"/>
+    <circle cx="790" cy="210" r="2"/><circle cx="980" cy="175" r="3"/>
+  </g>
+  <g class="snow-fast" fill="#ffffff">
+    <circle cx="75" cy="50" r="1.8"/><circle cx="370" cy="40" r="2.4"/>
+    <circle cx="610" cy="110" r="1.8"/><circle cx="745" cy="25" r="2.6"/>
+    <circle cx="1130" cy="55" r="2.2"/><circle cx="240" cy="130" r="1.6"/>
+    <circle cx="920" cy="120" r="2"/>
+  </g>
+
+  <path d="M -20,10 Q 300,115 600,25 Q 900,115 1220,10" fill="none" stroke="#475569" stroke-width="2.5"/>
+  <g class="twinkle-a">
+    <circle cx="140" cy="54" r="26" fill="url(#bulbGlow)"/><ellipse cx="140" cy="54" rx="5" ry="8" fill="#fef08a"/>
+    <circle cx="340" cy="64" r="26" fill="url(#bulbGlow)"/><ellipse cx="340" cy="64" rx="5" ry="8" fill="#fef08a"/>
+    <circle cx="540" cy="31" r="26" fill="url(#bulbGlow)"/><ellipse cx="540" cy="31" rx="5" ry="8" fill="#fef08a"/>
+    <circle cx="740" cy="49" r="26" fill="url(#bulbGlow)"/><ellipse cx="740" cy="49" rx="5" ry="8" fill="#fef08a"/>
+    <circle cx="940" cy="62" r="26" fill="url(#bulbGlow)"/><ellipse cx="940" cy="62" rx="5" ry="8" fill="#fef08a"/>
+    <circle cx="1120" cy="32" r="26" fill="url(#bulbGlow)"/><ellipse cx="1120" cy="32" rx="5" ry="8" fill="#fef08a"/>
+  </g>
+  <g class="twinkle-b">
+    <circle cx="240" cy="65" r="26" fill="url(#bulbGlow)"/><ellipse cx="240" cy="65" rx="5" ry="8" fill="#fde047"/>
+    <circle cx="440" cy="48" r="26" fill="url(#bulbGlow)"/><ellipse cx="440" cy="48" rx="5" ry="8" fill="#fde047"/>
+    <circle cx="640" cy="32" r="26" fill="url(#bulbGlow)"/><ellipse cx="640" cy="32" rx="5" ry="8" fill="#fde047"/>
+    <circle cx="840" cy="63" r="26" fill="url(#bulbGlow)"/><ellipse cx="840" cy="63" rx="5" ry="8" fill="#fde047"/>
+    <circle cx="1030" cy="50" r="26" fill="url(#bulbGlow)"/><ellipse cx="1030" cy="50" rx="5" ry="8" fill="#fde047"/>
+  </g>
+  
+  <g transform="translate(-10, -10)">
+    <use href="#pineSprig" transform="rotate(28) scale(2.4)"/>
+    <use href="#pineSprig" transform="translate(30, 5) rotate(12) scale(2.1)"/>
+    <use href="#pineSprig" transform="translate(-10, 45) rotate(52) scale(2.0)"/>
+    <line x1="155" y1="68" x2="155" y2="125" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="149" y="122" width="12" height="6" rx="2" fill="#fbbf24"/>
+    <circle cx="155" cy="148" r="22" fill="url(#goldOrnament)"/>
+    <line x1="75" y1="138" x2="75" y2="195" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="69" y="192" width="12" height="6" rx="2" fill="#fbbf24"/>
+    <circle cx="75" cy="216" r="20" fill="url(#redOrnament)"/>
+  </g>
+
+  <g transform="translate(1210, -10) scale(-1, 1)">
+    <use href="#pineSprig" transform="rotate(28) scale(2.4)"/>
+    <use href="#pineSprig" transform="translate(30, 5) rotate(12) scale(2.1)"/>
+    <use href="#pineSprig" transform="translate(-10, 45) rotate(52) scale(2.0)"/>
+    <line x1="155" y1="68" x2="155" y2="125" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="149" y="122" width="12" height="6" rx="2" fill="#fbbf24"/>
+    <circle cx="155" cy="148" r="22" fill="url(#redOrnament)"/>
+    <line x1="75" y1="138" x2="75" y2="195" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="69" y="192" width="12" height="6" rx="2" fill="#fbbf24"/>
+    <circle cx="75" cy="216" r="20" fill="url(#goldOrnament)"/>
+  </g>
+</svg>
+<text x="600" y="345" text-anchor="middle" class="brand-title">Barze</text>
+  
+  <g transform="translate(505, 395)">
+    <rect width="190" height="54" rx="27" fill="url(#btnGrad)" stroke="#fbbf24" stroke-width="2.5"/>
+    <text x="95" y="34" text-anchor="middle" class="btext">New update coming soon</text>
+  </g>
