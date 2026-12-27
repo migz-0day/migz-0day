@@ -57,9 +57,9 @@ Here are some ideas to get you started:
 ![Medusa](https://img.shields.io/badge/Medusa-000000?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 
 <!--
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-04202C?style=flat-square&logo=nmap&logoColor=white)
 ![SpiderFoot](https://img.shields.io/badge/SpiderFoot-1E1E1E?style=flat-square&logo=python&logoColor=white)
 ![cURL](https://img.shields.io/badge/cURL-07354A?style=flat-square&logo=curl&logoColor=white)
